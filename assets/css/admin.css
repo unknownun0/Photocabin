@@ -1,0 +1,58 @@
+/* The Photo Cabin — Admin Dashboard Stylesheet */
+
+/* --- Utility (admin-only) --- */
+.bg-green { background: #22c55e; }
+.bg-red { background: #ef4444; }
+.bg-red-light { background: #f8717133; }
+
+.border-accent-thin { border-color: #e0b7754d; }
+
+.btn-green { background: #22c55e; color: #fff; border-radius: 0.5rem; font-weight: 500; }
+.btn-green:hover { opacity: 0.85; }
+.btn-red { background: #ef4444; color: #fff; border-radius: 0.5rem; font-weight: 500; }
+.btn-red:hover { opacity: 0.85; }
+.btn-resched { background: #84cc16; color: #fff; border-radius: 0.5rem; font-weight: 500; }
+.btn-resched:hover { opacity: 0.85; }
+.btn-confirm-pay { background: #e0b775; color: #fff; border-radius: 0.5rem; font-weight: 500; }
+
+/* --- Tab Nav --- */
+.tab-link { padding-bottom: 0.75rem; font-size: 0.875rem; font-weight: 500; transition: color 0.2s; }
+.tab-active { border-bottom: 2px solid #e0b775; color: #fff; }
+.tab-inactive { color: #9CA3AF; }
+
+/* --- Stat Boxes --- */
+.stat-box-item { background: #1a191e; border: 1px solid #2a292f; border-radius: 0.75rem; padding: 0.75rem 1rem; }
+
+/* --- Calendar Day Hover States (admin) --- */
+.day-has-pending:hover  { background: rgba(248, 113, 113, 0.12) !important; border-color: #f87171 !important; }
+.day-has-approved:hover { background: rgba(34, 197, 94, 0.12) !important; border-color: #22c55e !important; }
+.day-has-both:hover     { background: rgba(248, 113, 113, 0.12) !important; border-color: #f87171 !important; }
+
+/* --- Chat Layout --- */
+.msg-layout { display: flex; gap: 1rem; }
+.msg-sidebar { width: 20rem; flex-shrink: 0; border-radius: 1rem; overflow: hidden; display: flex; flex-direction: column; }
+.msg-chat { flex: 1; border-radius: 1rem; display: flex; flex-direction: column; }
+
+/* --- Conv Items --- */
+.conv-item { border-radius: 0.75rem; padding: 0.75rem; }
+.conv-item:hover { background: #2d2c33; }
+.conv-item-active { background: #2d2c33; }
+
+/* --- Admin Responsive --- */
+@media (max-width: 640px) {
+    .stat-box-item { padding: 8px 12px !important; font-size: 12px; }
+    .filter-bar { flex-wrap: wrap; gap: 6px; }
+    .filter-bar input, .filter-bar select { width: 100%; }
+    .filter-bar .flex { flex-wrap: wrap; width: 100%; }
+    .action-btns { flex-wrap: wrap; gap: 4px; }
+    .action-btns a, .action-btns button { font-size: 10px; padding: 4px 8px !important; }
+    .msg-layout { flex-direction: column; height: auto !important; }
+    .msg-sidebar { width: 100% !important; max-height: 200px; }
+    .msg-chat { height: 400px; }
+    .tab-nav { gap: 0; overflow-x: auto; white-space: nowrap; -webkit-overflow-scrolling: touch; }
+    .tab-nav a { padding: 10px 12px !important; font-size: 12px; }
+    .history-table { font-size: 11px; }
+    .history-table th, .history-table td { padding: 6px 8px !important; }
+    .detail-grid { grid-template-columns: 1fr !important; }
+    .pay-detail-grid { grid-template-columns: 1fr 1fr !important; }
+}
